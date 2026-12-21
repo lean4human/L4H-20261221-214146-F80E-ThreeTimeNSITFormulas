@@ -12,20 +12,6 @@
   "targets": {
     "proposition": {
       "kind": "written-result",
-      "state": "preparing",
-      "target_digest": "51e1fb2e742ec1cfe59b9d119ed9738a1edb195c6e97cac7c9fd45b01d0400e4",
-      "source": {
-        "revision": "f38498fa402dcdc50e3417266dfa01590e2618e2",
-        "path": "README.md",
-        "sha256": "36955dbd40dfa27b0136f3fc9692822352cacb2c0b30e84f61b6649aa69cf01e",
-        "authors": [
-          "Francesco Carli",
-          "Dario Melegari",
-          "Paolo Solinas"
-        ],
-        "locator": "Page 11, Appendix A, subsection 2, Lemma A.1 and Equations A1 through A5",
-        "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy."
-      },
       "reading": {
         "en": {
           "statement": "For the qubit model of Appendix A, the actual sequential measurement probabilities agree with the displayed Markov product and the corresponding one- and two-time formulas. With $u=R_1\\hat z$, $t=R_1n_\\perp$, $r=R_1 n$, $w=R_2^T\\hat z$, the four NSIT differences are exactly Equations A2 through A5. Condition B holds if and only if the longitudinal component of $t$ vanishes.",
@@ -37,7 +23,45 @@
           "title": "三时刻 Bloch 测量概率与精确 NSIT 差值",
           "value": "将原文给出的数学结论及其有限维模型写成精确可核验的命题。"
         }
-      }
+      },
+      "review": {
+        "boundary_cases": "All valid finite-dimensional states in the stated experiment, including singular pure states, zero visibility and extremal bias, are included when the theorem hypotheses allow them.",
+        "correspondence": {
+          "conclusion": "For the qubit model of Appendix A, the actual sequential measurement probabilities agree with the displayed Markov product and the corresponding one- and two-time formulas. With $u=R_1\\hat z$, $t=R_1n_\\perp$, $r=R_1 n$, $w=R_2^T\\hat z$, the four NSIT differences are exactly Equations A2 through A5. Condition B holds if and only if the longitudinal component of $t$ vanishes.",
+          "correspondence": "The appendix absorbs a rotation into the final effect. Its unit direction is the transposed second Bloch rotation applied to the z axis, and every unit direction has such a rotation. The positive and negative final effects have the stated bias and visibility. An unnormalized branch with trace and Bloch vector updates under the first two projectors by the corresponding signed z component. This exactly yields the scalar probabilities in Lemma A.1. The three vanishing NSIT conditions compare their actual marginalized distributions. The omitted middle measurement defines the fourth discrepancy as the largest absolute change over its four outcomes. All this is the original model, including mixed and pure initial states. The initial trace is one. A projection replaces the trace by half the old trace plus the signed longitudinal component and leaves only the signed longitudinal component of the new trace. Rotation is linear on its vector. Each final outcome is the linear effect on the unnormalized branch. This furnishes the six operational probabilities and none is identified with a different omitted-measurement protocol.",
+          "definitions": "A qubit initially has a real three-dimensional Bloch vector of norm at most one. Its first rotation is a real orthogonal three-by-three matrix of determinant one. The last measurement after the second rotation is described by a unit readout vector, a real bias and a nonnegative visibility with sum of absolute bias and visibility at most one. The first two measurements are ideal projective measurements in the z direction. All outcomes are binary, with Bool true representing the positive sign. The state is uncorrelated with other systems and induction is implemented by the sequential Born-rule probabilities.",
+          "hypotheses": "A qubit initially has a real three-dimensional Bloch vector of norm at most one. Its first rotation is a real orthogonal three-by-three matrix of determinant one. The last measurement after the second rotation is described by a unit readout vector, a real bias and a nonnegative visibility with sum of absolute bias and visibility at most one. The first two measurements are ideal projective measurements in the z direction. All outcomes are binary, with Bool true representing the positive sign. The state is uncorrelated with other systems and induction is implemented by the sequential Born-rule probabilities.",
+          "reviewer": "site-review-iAAUULbSyCaRN38uoxeNeIXjlEilEF-XaWaAtBoRuJA",
+          "scope": "Page 11, Appendix A, subsection 2, Lemma A.1 and Equations A1 through A5",
+          "source_statement": "For the qubit model of Appendix A, the actual sequential measurement probabilities agree with the displayed Markov product and the corresponding one- and two-time formulas. With $u=R_1\\hat z$, $t=R_1n_\\perp$, $r=R_1 n$, $w=R_2^T\\hat z$, the four NSIT differences are exactly Equations A2 through A5. Condition B holds if and only if the longitudinal component of $t$ vanishes."
+        },
+        "dependencies": "Mathlib finite real matrices, finite sums, absolute values, square roots and logarithms. All six outcome-protocol formulas and the stated scalar optimization are independently proved in Lean.",
+        "domains": "A qubit initially has a real three-dimensional Bloch vector of norm at most one. Its first rotation is a real orthogonal three-by-three matrix of determinant one. The last measurement after the second rotation is described by a unit readout vector, a real bias and a nonnegative visibility with sum of absolute bias and visibility at most one. The first two measurements are ideal projective measurements in the z direction. All outcomes are binary, with Bool true representing the positive sign. The state is uncorrelated with other systems and induction is implemented by the sequential Born-rule probabilities.",
+        "evidence": {
+          "audit_sha256": "c2e701f06cdae732e4a23875823e39315ab9de0921358bf82cdaaa75159c9e0c",
+          "owner_pull_request": 1,
+          "proposal_sha256": "3b767a3e7f945b595c17643cfa6cf8390d41ac9dff34321ded195f709d07b511"
+        },
+        "nonvacuity": "The initially maximally mixed qubit with two equal quarter-turn rotations about the y axis and a final projective measurement realizes the maximal positive violation.",
+        "preparer": "site-publication-f38498fa402dcdc50e3417266dfa01590e2618e2",
+        "reviewer": "site-review-iAAUULbSyCaRN38uoxeNeIXjlEilEF-XaWaAtBoRuJA",
+        "source_sha256": "36955dbd40dfa27b0136f3fc9692822352cacb2c0b30e84f61b6649aa69cf01e",
+        "target_digest": "51e1fb2e742ec1cfe59b9d119ed9738a1edb195c6e97cac7c9fd45b01d0400e4"
+      },
+      "source": {
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 11, Appendix A, subsection 2, Lemma A.1 and Equations A1 through A5",
+        "path": "README.md",
+        "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy.",
+        "revision": "f38498fa402dcdc50e3417266dfa01590e2618e2",
+        "sha256": "36955dbd40dfa27b0136f3fc9692822352cacb2c0b30e84f61b6649aa69cf01e"
+      },
+      "state": "ready",
+      "target_digest": "51e1fb2e742ec1cfe59b9d119ed9738a1edb195c6e97cac7c9fd45b01d0400e4"
     }
   }
 }
