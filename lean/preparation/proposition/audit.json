@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "A branch of weight zero requires no division by its probability.",
+      "clause": "threeTimeNSITFormulas",
+      "conclusion": "All six operational probabilities, four signed differences and both directions of condition B agree.",
+      "definitions": "The branch weight is the trace, so projection updates the unnormalized longitudinal component.",
+      "dependencies": "Summing the last stochastic transition gives one, recovering the second marginal from B.",
+      "hypotheses": "The rotation is special orthogonal and the unit final direction absorbs the second rotation.",
+      "nonvacuity": "The identity rotation with zero vector and projective readout is admissible.",
+      "quantifiers": "Every valid experiment and every sign in each selected protocol is covered.",
+      "scope_and_credit": "Lemma A.1 on page eleven derives these identities for the credited three authors.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "3b767a3e7f945b595c17643cfa6cf8390d41ac9dff34321ded195f709d07b511",
+  "repository": "lean4human/L4H-20261221-214146-F80E-ThreeTimeNSITFormulas",
+  "reviewer_operation": "site-review-iAAUULbSyCaRN38uoxeNeIXjlEilEF-XaWaAtBoRuJA",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The branch weight is the trace, so projection updates the unnormalized longitudinal component. The rotation is special orthogonal and the unit final direction absorbs the second rotation. All six operational probabilities, four signed differences and both directions of condition B agree. Summing the last stochastic transition gives one, recovering the second marginal from B.",
+  "source_digest": "36955dbd40dfa27b0136f3fc9692822352cacb2c0b30e84f61b6649aa69cf01e",
+  "target_id": "proposition"
+}
