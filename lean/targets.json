@@ -9,5 +9,35 @@
   "harness_revision": "1380b21ebd6fb5b4bdfead5e585487f932178f23",
   "repository": "lean4human/L4H-20261221-214146-F80E-ThreeTimeNSITFormulas",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "51e1fb2e742ec1cfe59b9d119ed9738a1edb195c6e97cac7c9fd45b01d0400e4",
+      "source": {
+        "revision": "f38498fa402dcdc50e3417266dfa01590e2618e2",
+        "path": "README.md",
+        "sha256": "36955dbd40dfa27b0136f3fc9692822352cacb2c0b30e84f61b6649aa69cf01e",
+        "authors": [
+          "Francesco Carli",
+          "Dario Melegari",
+          "Paolo Solinas"
+        ],
+        "locator": "Page 11, Appendix A, subsection 2, Lemma A.1 and Equations A1 through A5",
+        "prior_credit": "Carli, Melegari and Solinas establish this result in the fixed paper. The finite Lean development independently verifies it from the stated Bloch model. The original paper credits Nath, Saha, Home and Sinha for the two-time optimization and strategy."
+      },
+      "reading": {
+        "en": {
+          "statement": "For the qubit model of Appendix A, the actual sequential measurement probabilities agree with the displayed Markov product and the corresponding one- and two-time formulas. With $u=R_1\\hat z$, $t=R_1n_\\perp$, $r=R_1 n$, $w=R_2^T\\hat z$, the four NSIT differences are exactly Equations A2 through A5. Condition B holds if and only if the longitudinal component of $t$ vanishes.",
+          "title": "Three-time Bloch measurement probabilities and exact NSIT differences",
+          "value": "The source gives the probabilities and all four comparison formulas. The Lean target uses unnormalized trace and Bloch vector operations to calculate all six relevant protocols independently of their closed formulas. The identity is proved algebraically for every physically valid experiment."
+        },
+        "zh": {
+          "statement": "对附录 A 的量子比特模型，真实顺序测量概率等于原文的 Markov 乘积及对应单时刻与双时刻公式。令 $u=R_1\\hat z$、$t=R_1n_\\perp$、$r=R_1n$、$w=R_2^T\\hat z$，四个 NSIT 差值精确满足式 A2 至 A5，且 B 条件当且仅当 $t$ 的纵向分量为零。",
+          "title": "三时刻 Bloch 测量概率与精确 NSIT 差值",
+          "value": "将原文给出的数学结论及其有限维模型写成精确可核验的命题。"
+        }
+      }
+    }
+  }
 }
